@@ -1,11 +1,19 @@
 """CrewAI agents and tools inventory.
 
 Demonstrates agents with associated tools, standalone orphan tools,
-and standalone orphan agents without any associated tools. No LLM models are configured.
+standalone orphan agents without any associated tools, and an orphan LLM model.
 """
 
 from crewai import Agent, Crew, Task
 from crewai.tools import tool
+from langchain_openai import ChatOpenAI
+
+
+# ---------------------------------------------------------------------------
+# Models (Orphan - not associated with any agent)
+# ---------------------------------------------------------------------------
+
+llm_gpt4o = ChatOpenAI(model="gpt-4o", temperature=0.1)
 
 
 # ---------------------------------------------------------------------------
@@ -44,7 +52,7 @@ quantum_safe_cryptographer = Agent(
     role="Quantum-Safe Cryptographer",
     goal="Evaluate and implement post-quantum cryptographic algorithms and key exchange protocols",
     backstory="Specialist in lattice-based cryptography, NIST PQC standards, and quantum entropy verification.",
-    tools=[quantum_entropy_analyzer],
+    tools=[],
 )
 
 satellite_telemetry_processor = Agent(
