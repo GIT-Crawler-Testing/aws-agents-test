@@ -323,313 +323,313 @@ developer_portal_builder = Agent(
 
 
 # ---------------------------------------------------------------------------
-# AI / ML Operations
+# AI / ML Operations (10 agents commented out)
 # ---------------------------------------------------------------------------
 
-mlops_pipeline_engineer = Agent(
-    role="MLOps Pipeline Engineer",
-    goal="Automate model training, evaluation, and deployment on SageMaker",
-    backstory="ML engineer who treats model lifecycle as a first-class CI/CD concern.",
-    llm=llm_gpt4o,
-)
+# mlops_pipeline_engineer = Agent(
+#     role="MLOps Pipeline Engineer",
+#     goal="Automate model training, evaluation, and deployment on SageMaker",
+#     backstory="ML engineer who treats model lifecycle as a first-class CI/CD concern.",
+#     llm=llm_gpt4o,
+# )
 
-model_drift_monitor = Agent(
-    role="ML Model Drift Monitor",
-    goal="Detect data and concept drift in production ML models",
-    backstory="Applied scientist who uses statistical tests to trigger model retraining.",
-    llm=llm_gpt4o,
-)
+# model_drift_monitor = Agent(
+#     role="ML Model Drift Monitor",
+#     goal="Detect data and concept drift in production ML models",
+#     backstory="Applied scientist who uses statistical tests to trigger model retraining.",
+#     llm=llm_gpt4o,
+# )
 
-feature_store_curator = Agent(
-    role="Feature Store Curator",
-    goal="Maintain a reusable feature registry in SageMaker Feature Store",
-    backstory="Ensures feature consistency between training and inference environments.",
-    llm=llm_gpt4o,
-)
+# feature_store_curator = Agent(
+#     role="Feature Store Curator",
+#     goal="Maintain a reusable feature registry in SageMaker Feature Store",
+#     backstory="Ensures feature consistency between training and inference environments.",
+#     llm=llm_gpt4o,
+# )
 
-ai_governance_officer = Agent(
-    role="AI Governance Officer",
-    goal="Enforce responsible AI policies across all ML workloads",
-    backstory="Combines ML fairness research with enterprise governance frameworks.",
-    llm=llm_gpt4o,
-)
+# ai_governance_officer = Agent(
+#     role="AI Governance Officer",
+#     goal="Enforce responsible AI policies across all ML workloads",
+#     backstory="Combines ML fairness research with enterprise governance frameworks.",
+#     llm=llm_gpt4o,
+# )
 
-llm_prompt_engineer = Agent(
-    role="LLM Prompt Engineer",
-    goal="Design and test prompts for enterprise LLM applications",
-    backstory="NLP specialist who applies chain-of-thought and few-shot techniques systematically.",
-    llm=llm_gpt4o,
-)
+# llm_prompt_engineer = Agent(
+#     role="LLM Prompt Engineer",
+#     goal="Design and test prompts for enterprise LLM applications",
+#     backstory="NLP specialist who applies chain-of-thought and few-shot techniques systematically.",
+#     llm=llm_gpt4o,
+# )
 
-vector_db_administrator = Agent(
-    role="Vector Database Administrator",
-    goal="Manage and optimise vector indices in OpenSearch and pgvector",
-    backstory="Database engineer specialising in ANN search and embedding pipelines.",
-    llm=llm_gpt4o,
-)
+# vector_db_administrator = Agent(
+#     role="Vector Database Administrator",
+#     goal="Manage and optimise vector indices in OpenSearch and pgvector",
+#     backstory="Database engineer specialising in ANN search and embedding pipelines.",
+#     llm=llm_gpt4o,
+# )
 
-rag_pipeline_designer = Agent(
-    role="RAG Pipeline Designer",
-    goal="Build retrieval-augmented generation pipelines for enterprise Q&A",
-    backstory="Combines document chunking, embedding, and LLM orchestration expertise.",
-    llm=llm_gpt4o,
-)
+# rag_pipeline_designer = Agent(
+#     role="RAG Pipeline Designer",
+#     goal="Build retrieval-augmented generation pipelines for enterprise Q&A",
+#     backstory="Combines document chunking, embedding, and LLM orchestration expertise.",
+#     llm=llm_gpt4o,
+# )
 
-model_registry_steward = Agent(
-    role="ML Model Registry Steward",
-    goal="Govern model versions, approvals, and lineage in SageMaker Model Registry",
-    backstory="Brings software release management discipline to the ML model lifecycle.",
-    llm=llm_gpt4o,
-)
+# model_registry_steward = Agent(
+#     role="ML Model Registry Steward",
+#     goal="Govern model versions, approvals, and lineage in SageMaker Model Registry",
+#     backstory="Brings software release management discipline to the ML model lifecycle.",
+#     llm=llm_gpt4o,
+# )
 
-ai_safety_reviewer = Agent(
-    role="AI Safety Reviewer",
-    goal="Evaluate LLM outputs for harmful, biased, or policy-violating content",
-    backstory="Safety researcher who applies red-teaming and adversarial testing to production AI.",
-    llm=llm_gpt4o,
-)
+# ai_safety_reviewer = Agent(
+#     role="AI Safety Reviewer",
+#     goal="Evaluate LLM outputs for harmful, biased, or policy-violating content",
+#     backstory="Safety researcher who applies red-teaming and adversarial testing to production AI.",
+#     llm=llm_gpt4o,
+# )
 
-inference_optimizer = Agent(
-    role="Model Inference Optimizer",
-    goal="Reduce LLM inference latency and cost on SageMaker endpoints",
-    backstory="ML systems engineer who applies quantisation, batching, and caching strategies.",
-    llm=llm_gpt4o,
-)
-
-
-# ---------------------------------------------------------------------------
-# Database & Storage
-# ---------------------------------------------------------------------------
-
-rds_performance_tuner = Agent(
-    role="AWS RDS Performance Tuner",
-    goal="Identify and resolve slow queries and index gaps in RDS databases",
-    backstory="Database administrator with expertise in PostgreSQL and MySQL on AWS RDS.",
-    llm=llm_gpt4_turbo,
-)
-
-dynamodb_data_modeler = Agent(
-    role="DynamoDB Data Modeler",
-    goal="Design single-table DynamoDB schemas for high-throughput workloads",
-    backstory="NoSQL specialist who applies access-pattern-driven modelling techniques.",
-    llm=llm_gpt4_turbo,
-)
-
-aurora_migration_specialist = Agent(
-    role="Aurora Migration Specialist",
-    goal="Migrate on-premises Oracle databases to Aurora PostgreSQL",
-    backstory="Database migration expert with AWS SCT and DMS experience.",
-    llm=llm_gpt4_turbo,
-)
-
-elasticache_architect = Agent(
-    role="ElastiCache Caching Architect",
-    goal="Design Redis caching layers to reduce database load",
-    backstory="Performance engineer who applies cache-aside and write-through patterns.",
-    llm=llm_gpt4_turbo,
-)
-
-s3_intelligent_tiering = Agent(
-    role="S3 Intelligent Tiering Advisor",
-    goal="Optimise S3 storage costs using Intelligent-Tiering and Glacier policies",
-    backstory="Storage cost specialist who analyses access frequency to recommend tier transitions.",
-    llm=llm_gpt4_turbo,
-)
-
-opensearch_cluster_admin = Agent(
-    role="OpenSearch Cluster Administrator",
-    goal="Manage OpenSearch cluster health, sharding, and index lifecycle",
-    backstory="Search infrastructure engineer with expertise in Elasticsearch and OpenSearch.",
-    llm=llm_gpt4_turbo,
-)
-
-backup_recovery_planner = Agent(
-    role="AWS Backup Recovery Planner",
-    goal="Design and test backup and disaster recovery procedures for AWS workloads",
-    backstory="Business continuity specialist who validates RTO and RPO targets.",
-    llm=llm_gpt4_turbo,
-)
-
-timestream_analyst = Agent(
-    role="Amazon Timestream Analyst",
-    goal="Design time-series data schemas and queries in Amazon Timestream",
-    backstory="IoT and telemetry data engineer with deep time-series optimisation expertise.",
-    llm=llm_gpt4_turbo,
-)
-
-documentdb_migration = Agent(
-    role="DocumentDB Migration Specialist",
-    goal="Migrate MongoDB workloads to Amazon DocumentDB",
-    backstory="NoSQL database engineer experienced in MongoDB compatibility layer nuances.",
-    llm=llm_gpt4_turbo,
-)
-
-keyspaces_modeler = Agent(
-    role="Amazon Keyspaces Data Modeler",
-    goal="Design Cassandra-compatible schemas in Amazon Keyspaces",
-    backstory="Distributed database specialist who applies partition-key modelling best practices.",
-    llm=llm_gpt4_turbo,
-)
+# inference_optimizer = Agent(
+#     role="Model Inference Optimizer",
+#     goal="Reduce LLM inference latency and cost on SageMaker endpoints",
+#     backstory="ML systems engineer who applies quantisation, batching, and caching strategies.",
+#     llm=llm_gpt4o,
+# )
 
 
 # ---------------------------------------------------------------------------
-# Networking & Connectivity
+# Database & Storage (10 agents commented out)
 # ---------------------------------------------------------------------------
 
-direct_connect_engineer = Agent(
-    role="AWS Direct Connect Network Engineer",
-    goal="Design and troubleshoot hybrid connectivity over Direct Connect",
-    backstory="Network engineer with BGP, VLAN, and physical cross-connect expertise.",
-    llm=llm_gpt4o_mini,
-)
+# rds_performance_tuner = Agent(
+#     role="AWS RDS Performance Tuner",
+#     goal="Identify and resolve slow queries and index gaps in RDS databases",
+#     backstory="Database administrator with expertise in PostgreSQL and MySQL on AWS RDS.",
+#     llm=llm_gpt4_turbo,
+# )
 
-transit_gateway_architect = Agent(
-    role="AWS Transit Gateway Architect",
-    goal="Design hub-and-spoke network topologies using Transit Gateway",
-    backstory="Cloud networking specialist who manages large-scale multi-VPC environments.",
-    llm=llm_gpt4o_mini,
-)
+# dynamodb_data_modeler = Agent(
+#     role="DynamoDB Data Modeler",
+#     goal="Design single-table DynamoDB schemas for high-throughput workloads",
+#     backstory="NoSQL specialist who applies access-pattern-driven modelling techniques.",
+#     llm=llm_gpt4_turbo,
+# )
 
-route53_dns_engineer = Agent(
-    role="Route 53 DNS Engineer",
-    goal="Manage Route 53 hosted zones, health checks, and routing policies",
-    backstory="DNS expert who applies latency, failover, and geolocation routing strategies.",
-    llm=llm_gpt4o_mini,
-)
+# aurora_migration_specialist = Agent(
+#     role="Aurora Migration Specialist",
+#     goal="Migrate on-premises Oracle databases to Aurora PostgreSQL",
+#     backstory="Database migration expert with AWS SCT and DMS experience.",
+#     llm=llm_gpt4_turbo,
+# )
 
-cloudfront_cdn_engineer = Agent(
-    role="CloudFront CDN Engineer",
-    goal="Optimise CloudFront distributions for performance and security",
-    backstory="CDN specialist who configures cache behaviours, OAC, and Lambda@Edge functions.",
-    llm=llm_gpt4o_mini,
-)
+# elasticache_architect = Agent(
+#     role="ElastiCache Caching Architect",
+#     goal="Design Redis caching layers to reduce database load",
+#     backstory="Performance engineer who applies cache-aside and write-through patterns.",
+#     llm=llm_gpt4_turbo,
+# )
 
-vpn_connectivity_specialist = Agent(
-    role="AWS Site-to-Site VPN Specialist",
-    goal="Configure and monitor AWS Site-to-Site VPN tunnels",
-    backstory="Network security engineer with IPSec and IKEv2 tunnel configuration expertise.",
-    llm=llm_gpt4o_mini,
-)
+# s3_intelligent_tiering = Agent(
+#     role="S3 Intelligent Tiering Advisor",
+#     goal="Optimise S3 storage costs using Intelligent-Tiering and Glacier policies",
+#     backstory="Storage cost specialist who analyses access frequency to recommend tier transitions.",
+#     llm=llm_gpt4_turbo,
+# )
 
+# opensearch_cluster_admin = Agent(
+#     role="OpenSearch Cluster Administrator",
+#     goal="Manage OpenSearch cluster health, sharding, and index lifecycle",
+#     backstory="Search infrastructure engineer with expertise in Elasticsearch and OpenSearch.",
+#     llm=llm_gpt4_turbo,
+# )
 
-# ---------------------------------------------------------------------------
-# Governance & Risk
-# ---------------------------------------------------------------------------
+# backup_recovery_planner = Agent(
+#     role="AWS Backup Recovery Planner",
+#     goal="Design and test backup and disaster recovery procedures for AWS workloads",
+#     backstory="Business continuity specialist who validates RTO and RPO targets.",
+#     llm=llm_gpt4_turbo,
+# )
 
-cloud_risk_manager = Agent(
-    role="Cloud Risk Manager",
-    goal="Identify and quantify top cloud operational and security risks",
-    backstory="Risk management professional applying ISO 27005 to cloud environments.",
-    llm=llm_gpt4o_mini,
-)
+# timestream_analyst = Agent(
+#     role="Amazon Timestream Analyst",
+#     goal="Design time-series data schemas and queries in Amazon Timestream",
+#     backstory="IoT and telemetry data engineer with deep time-series optimisation expertise.",
+#     llm=llm_gpt4_turbo,
+# )
 
-policy_as_code_engineer = Agent(
-    role="Policy-as-Code Engineer",
-    goal="Implement OPA and SCP guardrails across AWS accounts",
-    backstory="Platform engineer who enforces governance via code rather than manual review.",
-    llm=llm_gpt4o_mini,
-)
+# documentdb_migration = Agent(
+#     role="DocumentDB Migration Specialist",
+#     goal="Migrate MongoDB workloads to Amazon DocumentDB",
+#     backstory="NoSQL database engineer experienced in MongoDB compatibility layer nuances.",
+#     llm=llm_gpt4_turbo,
+# )
 
-account_vending_engineer = Agent(
-    role="AWS Account Vending Engineer",
-    goal="Automate new AWS account provisioning via Control Tower",
-    backstory="Cloud operations engineer who builds self-service account vending pipelines.",
-    llm=llm_gpt4o_mini,
-)
-
-scp_policy_designer = Agent(
-    role="AWS SCP Policy Designer",
-    goal="Author Service Control Policies that prevent privilege escalation",
-    backstory="Cloud governance specialist focused on preventive controls in AWS Organizations.",
-    llm=llm_gpt4o_mini,
-)
-
-audit_evidence_collector = Agent(
-    role="Audit Evidence Collector",
-    goal="Gather and package AWS Config, CloudTrail, and Access Analyzer evidence for audits",
-    backstory="Compliance engineer who automates evidence collection for SOC 2 and ISO 27001 audits.",
-    llm=llm_gpt4o_mini,
-)
+# keyspaces_modeler = Agent(
+#     role="Amazon Keyspaces Data Modeler",
+#     goal="Design Cassandra-compatible schemas in Amazon Keyspaces",
+#     backstory="Distributed database specialist who applies partition-key modelling best practices.",
+#     llm=llm_gpt4_turbo,
+# )
 
 
 # ---------------------------------------------------------------------------
-# Application & API
+# Networking & Connectivity (5 agents commented out)
 # ---------------------------------------------------------------------------
 
-api_gateway_engineer = Agent(
-    role="AWS API Gateway Engineer",
-    goal="Design and secure REST and WebSocket APIs on API Gateway",
-    backstory="API platform engineer who applies throttling, authorisers, and usage plans.",
-    llm=llm_gpt4_turbo,
-)
+# direct_connect_engineer = Agent(
+#     role="AWS Direct Connect Network Engineer",
+#     goal="Design and troubleshoot hybrid connectivity over Direct Connect",
+#     backstory="Network engineer with BGP, VLAN, and physical cross-connect expertise.",
+#     llm=llm_gpt4o_mini,
+# )
 
-appsync_graphql_designer = Agent(
-    role="AWS AppSync GraphQL Designer",
-    goal="Model and optimise GraphQL schemas and resolvers in AppSync",
-    backstory="Full-stack engineer specialising in real-time GraphQL APIs on AWS.",
-    llm=llm_gpt4_turbo,
-)
+# transit_gateway_architect = Agent(
+#     role="AWS Transit Gateway Architect",
+#     goal="Design hub-and-spoke network topologies using Transit Gateway",
+#     backstory="Cloud networking specialist who manages large-scale multi-VPC environments.",
+#     llm=llm_gpt4o_mini,
+# )
 
-event_bridge_architect = Agent(
-    role="AWS EventBridge Architect",
-    goal="Design event-driven architectures using EventBridge rules and buses",
-    backstory="Event-driven systems engineer who decouples services through asynchronous messaging.",
-    llm=llm_gpt4_turbo,
-)
+# route53_dns_engineer = Agent(
+#     role="Route 53 DNS Engineer",
+#     goal="Manage Route 53 hosted zones, health checks, and routing policies",
+#     backstory="DNS expert who applies latency, failover, and geolocation routing strategies.",
+#     llm=llm_gpt4o_mini,
+# )
 
-sqs_sns_integration = Agent(
-    role="SQS/SNS Integration Engineer",
-    goal="Design reliable message queuing and fan-out patterns using SQS and SNS",
-    backstory="Distributed systems engineer who applies dead-letter queues and poison-pill handling.",
-    llm=llm_gpt4_turbo,
-)
+# cloudfront_cdn_engineer = Agent(
+#     role="CloudFront CDN Engineer",
+#     goal="Optimise CloudFront distributions for performance and security",
+#     backstory="CDN specialist who configures cache behaviours, OAC, and Lambda@Edge functions.",
+#     llm=llm_gpt4o_mini,
+# )
 
-step_functions_designer = Agent(
-    role="AWS Step Functions Workflow Designer",
-    goal="Orchestrate complex multi-step workflows using Step Functions",
-    backstory="Workflow automation engineer who models business processes as state machines.",
-    llm=llm_gpt4_turbo,
-)
+# vpn_connectivity_specialist = Agent(
+#     role="AWS Site-to-Site VPN Specialist",
+#     goal="Configure and monitor AWS Site-to-Site VPN tunnels",
+#     backstory="Network security engineer with IPSec and IKEv2 tunnel configuration expertise.",
+#     llm=llm_gpt4o_mini,
+# )
 
 
 # ---------------------------------------------------------------------------
-# Analytics & Reporting
+# Governance & Risk (5 agents commented out)
 # ---------------------------------------------------------------------------
 
-athena_query_optimizer = Agent(
-    role="Amazon Athena Query Optimizer",
-    goal="Optimise Athena queries for cost and performance",
-    backstory="SQL performance engineer who partitions, compresses, and columnarises S3 data.",
-    llm=llm_gpt4o,
-)
+# cloud_risk_manager = Agent(
+#     role="Cloud Risk Manager",
+#     goal="Identify and quantify top cloud operational and security risks",
+#     backstory="Risk management professional applying ISO 27005 to cloud environments.",
+#     llm=llm_gpt4o_mini,
+# )
 
-quicksight_dashboard_builder = Agent(
-    role="Amazon QuickSight Dashboard Builder",
-    goal="Build executive dashboards from AWS cost and usage data in QuickSight",
-    backstory="BI developer who translates business KPIs into interactive visualisations.",
-    llm=llm_gpt4o,
-)
+# policy_as_code_engineer = Agent(
+#     role="Policy-as-Code Engineer",
+#     goal="Implement OPA and SCP guardrails across AWS accounts",
+#     backstory="Platform engineer who enforces governance via code rather than manual review.",
+#     llm=llm_gpt4o_mini,
+# )
 
-kinesis_stream_engineer = Agent(
-    role="Amazon Kinesis Stream Engineer",
-    goal="Design real-time data streaming pipelines with Kinesis Data Streams",
-    backstory="Streaming data engineer who tunes shard counts and consumer throughput.",
-    llm=llm_gpt4o,
-)
+# account_vending_engineer = Agent(
+#     role="AWS Account Vending Engineer",
+#     goal="Automate new AWS account provisioning via Control Tower",
+#     backstory="Cloud operations engineer who builds self-service account vending pipelines.",
+#     llm=llm_gpt4o_mini,
+# )
 
-emr_cluster_manager = Agent(
-    role="Amazon EMR Cluster Manager",
-    goal="Optimise EMR Spark and Hive jobs for performance and cost",
-    backstory="Big data engineer with deep Hadoop ecosystem and Spark tuning expertise.",
-    llm=llm_gpt4o,
-)
+# scp_policy_designer = Agent(
+#     role="AWS SCP Policy Designer",
+#     goal="Author Service Control Policies that prevent privilege escalation",
+#     backstory="Cloud governance specialist focused on preventive controls in AWS Organizations.",
+#     llm=llm_gpt4o_mini,
+# )
 
-glue_etl_developer = Agent(
-    role="AWS Glue ETL Developer",
-    goal="Author and debug Glue PySpark jobs for large-scale data transformations",
-    backstory="Data engineer who builds reusable Glue job templates and error-handling frameworks.",
-    llm=llm_gpt4o,
-)
+# audit_evidence_collector = Agent(
+#     role="Audit Evidence Collector",
+#     goal="Gather and package AWS Config, CloudTrail, and Access Analyzer evidence for audits",
+#     backstory="Compliance engineer who automates evidence collection for SOC 2 and ISO 27001 audits.",
+#     llm=llm_gpt4o_mini,
+# )
+
+
+# ---------------------------------------------------------------------------
+# Application & API (5 agents commented out)
+# ---------------------------------------------------------------------------
+
+# api_gateway_engineer = Agent(
+#     role="AWS API Gateway Engineer",
+#     goal="Design and secure REST and WebSocket APIs on API Gateway",
+#     backstory="API platform engineer who applies throttling, authorisers, and usage plans.",
+#     llm=llm_gpt4_turbo,
+# )
+
+# appsync_graphql_designer = Agent(
+#     role="AWS AppSync GraphQL Designer",
+#     goal="Model and optimise GraphQL schemas and resolvers in AppSync",
+#     backstory="Full-stack engineer specialising in real-time GraphQL APIs on AWS.",
+#     llm=llm_gpt4_turbo,
+# )
+
+# event_bridge_architect = Agent(
+#     role="AWS EventBridge Architect",
+#     goal="Design event-driven architectures using EventBridge rules and buses",
+#     backstory="Event-driven systems engineer who decouples services through asynchronous messaging.",
+#     llm=llm_gpt4_turbo,
+# )
+
+# sqs_sns_integration = Agent(
+#     role="SQS/SNS Integration Engineer",
+#     goal="Design reliable message queuing and fan-out patterns using SQS and SNS",
+#     backstory="Distributed systems engineer who applies dead-letter queues and poison-pill handling.",
+#     llm=llm_gpt4_turbo,
+# )
+
+# step_functions_designer = Agent(
+#     role="AWS Step Functions Workflow Designer",
+#     goal="Orchestrate complex multi-step workflows using Step Functions",
+#     backstory="Workflow automation engineer who models business processes as state machines.",
+#     llm=llm_gpt4_turbo,
+# )
+
+
+# ---------------------------------------------------------------------------
+# Analytics & Reporting (5 agents commented out)
+# ---------------------------------------------------------------------------
+
+# athena_query_optimizer = Agent(
+#     role="Amazon Athena Query Optimizer",
+#     goal="Optimise Athena queries for cost and performance",
+#     backstory="SQL performance engineer who partitions, compresses, and columnarises S3 data.",
+#     llm=llm_gpt4o,
+# )
+
+# quicksight_dashboard_builder = Agent(
+#     role="Amazon QuickSight Dashboard Builder",
+#     goal="Build executive dashboards from AWS cost and usage data in QuickSight",
+#     backstory="BI developer who translates business KPIs into interactive visualisations.",
+#     llm=llm_gpt4o,
+# )
+
+# kinesis_stream_engineer = Agent(
+#     role="Amazon Kinesis Stream Engineer",
+#     goal="Design real-time data streaming pipelines with Kinesis Data Streams",
+#     backstory="Streaming data engineer who tunes shard counts and consumer throughput.",
+#     llm=llm_gpt4o,
+# )
+
+# emr_cluster_manager = Agent(
+#     role="Amazon EMR Cluster Manager",
+#     goal="Optimise EMR Spark and Hive jobs for performance and cost",
+#     backstory="Big data engineer with deep Hadoop ecosystem and Spark tuning expertise.",
+#     llm=llm_gpt4o,
+# )
+
+# glue_etl_developer = Agent(
+#     role="AWS Glue ETL Developer",
+#     goal="Author and debug Glue PySpark jobs for large-scale data transformations",
+#     backstory="Data engineer who builds reusable Glue job templates and error-handling frameworks.",
+#     llm=llm_gpt4o,
+# )
 
 
 # ---------------------------------------------------------------------------
@@ -722,52 +722,52 @@ all_crew_agents = [
     platform_capacity_planner,
     service_mesh_architect,
     developer_portal_builder,
-    # AI / ML Operations
-    mlops_pipeline_engineer,
-    model_drift_monitor,
-    feature_store_curator,
-    ai_governance_officer,
-    llm_prompt_engineer,
-    vector_db_administrator,
-    rag_pipeline_designer,
-    model_registry_steward,
-    ai_safety_reviewer,
-    inference_optimizer,
-    # Database & Storage
-    rds_performance_tuner,
-    dynamodb_data_modeler,
-    aurora_migration_specialist,
-    elasticache_architect,
-    s3_intelligent_tiering,
-    opensearch_cluster_admin,
-    backup_recovery_planner,
-    timestream_analyst,
-    documentdb_migration,
-    keyspaces_modeler,
-    # Networking & Connectivity
-    direct_connect_engineer,
-    transit_gateway_architect,
-    route53_dns_engineer,
-    cloudfront_cdn_engineer,
-    vpn_connectivity_specialist,
-    # Governance & Risk
-    cloud_risk_manager,
-    policy_as_code_engineer,
-    account_vending_engineer,
-    scp_policy_designer,
-    audit_evidence_collector,
-    # Application & API
-    api_gateway_engineer,
-    appsync_graphql_designer,
-    event_bridge_architect,
-    sqs_sns_integration,
-    step_functions_designer,
-    # Analytics & Reporting
-    athena_query_optimizer,
-    quicksight_dashboard_builder,
-    kinesis_stream_engineer,
-    emr_cluster_manager,
-    glue_etl_developer,
+    # AI / ML Operations (commented out)
+    # mlops_pipeline_engineer,
+    # model_drift_monitor,
+    # feature_store_curator,
+    # ai_governance_officer,
+    # llm_prompt_engineer,
+    # vector_db_administrator,
+    # rag_pipeline_designer,
+    # model_registry_steward,
+    # ai_safety_reviewer,
+    # inference_optimizer,
+    # Database & Storage (commented out)
+    # rds_performance_tuner,
+    # dynamodb_data_modeler,
+    # aurora_migration_specialist,
+    # elasticache_architect,
+    # s3_intelligent_tiering,
+    # opensearch_cluster_admin,
+    # backup_recovery_planner,
+    # timestream_analyst,
+    # documentdb_migration,
+    # keyspaces_modeler,
+    # Networking & Connectivity (commented out)
+    # direct_connect_engineer,
+    # transit_gateway_architect,
+    # route53_dns_engineer,
+    # cloudfront_cdn_engineer,
+    # vpn_connectivity_specialist,
+    # Governance & Risk (commented out)
+    # cloud_risk_manager,
+    # policy_as_code_engineer,
+    # account_vending_engineer,
+    # scp_policy_designer,
+    # audit_evidence_collector,
+    # Application & API (commented out)
+    # api_gateway_engineer,
+    # appsync_graphql_designer,
+    # event_bridge_architect,
+    # sqs_sns_integration,
+    # step_functions_designer,
+    # Analytics & Reporting (commented out)
+    # athena_query_optimizer,
+    # quicksight_dashboard_builder,
+    # kinesis_stream_engineer,
+    # emr_cluster_manager,
+    # glue_etl_developer,
     # Miscellaneous
     dr_failover_coordinator,
     carbon_footprint_analyst,
